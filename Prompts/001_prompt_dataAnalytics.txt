@@ -1,0 +1,23 @@
+#Prompt para Extrair Insigths de feedback de clientes bancarios
+
+Quero que a IA analise comentarios de sobre pontos ruins do app do banco para identificar quais  as melhorias e correções podem ser feitas.
+
+O resultado será usado por pelo Product Owner para ores para orientar nas principais mudanças e melhorias que satisfaçam as necessidades do usuario final e do negócio,melhorando assim a experiencia do usuario.
+
+A entrega deve conter resumo em markdown, tabela mostrando as principais  pontos de reclamação deixando a hierarquia por conta da curtida de outros usuarios no comentario, uma coluna  com possiveis melhorias , uma lista de insights e ideias utilizadas por outros bancos.
+
+O resultado será considerado bom se for claro objetivo, baseado apenas nos comentarios e com acões e tecnicas e praticas que podem ser adotadas pelo PO e sua equipe.
+
+
+Contexto: Estou desenvolvendo um projeto de melhoria do aplicativo do banco com feedbacks dos usuários/clientes bancarios deixados na versão do aplicativo na playstore, relacionados a reclamações e problemas recorrentes com varios usuarios.
+
+Dados Disponiveis: A base de dados contem Comentário (content), Nota para o App (score) de 1 a 5, Curtidas de Outros Usuários no comentario (thumbsUpCount),Versão do Aplicativo (reviewCreatedVersion), Data do Comentário (at), Reposta do Banco (replyContent), Data da Resposta (repliedAt)
+
+Critérios de Análise: A IA deve classificar os feedbacks por temas, gravidade em relação as regras de negócio, classificando o impacto na experiencia do cliente conforme a quandidade de usuarios que curtiram o comentário.E se a solução sugerida na resposta do banco foi efetiva.
+
+Cuidados e restrições:
+ - Use apenas os dados fornecidos.
+ - Não invente numeros, causas ou conclusões.
+ - Não exponha dados pessoais ou sensiveis.
+ - Se houver informação insuficiente, indique a limitação.
+ - Use linguagem clara e voltada para analise de dados e tomada de decisoes.
